@@ -9,4 +9,4 @@ module.exports = withTM({
   typescript: {
     ignoreBuildErrors: true,
   },
-})
+});
