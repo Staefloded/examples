@@ -4,4 +4,4 @@ module.exports = ntm([
   '@vercel/edge-functions-ui',
   '@company/ui',
   '@company/utils',
-])
+]);

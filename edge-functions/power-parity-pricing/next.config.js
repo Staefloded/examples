@@ -4,4 +4,4 @@ module.exports = withTM({
   images: {
     domains: ['lipis.github.io'],
   },
-})
+});

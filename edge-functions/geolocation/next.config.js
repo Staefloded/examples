@@ -7,4 +7,4 @@ module.exports = withTM(
       domains: ['flagcdn.com'],
     },
   })
-)
+);
